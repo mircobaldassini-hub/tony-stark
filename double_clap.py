@@ -70,19 +70,19 @@ ACTIONS = [
 
 SONGS = [
     {
-        "file": "The Clash - Should I Stay Or Should I Go.wav",
+        "file": "startup_chime.wav",   # included — or replace with your own .wav!
         "start": 0,
-        "end": 23000,
-        "fade_out": 2000,
+        "end": 2200,
+        "fade_out": 0,
         "delay": 0,
     },
     # Add more songs — they play simultaneously!
     # {
-    #     "file": "voice_intro.wav",
-    #     "start": 0,
-    #     "end": 10000,
-    #     "fade_out": 0,
-    #     "delay": 3,
+    #     "file": "your_song.wav",
+    #     "start": 5000,
+    #     "end": 30000,
+    #     "fade_out": 2000,
+    #     "delay": 0,
     # },
 ]
 
